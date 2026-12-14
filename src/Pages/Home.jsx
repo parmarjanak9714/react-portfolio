@@ -66,7 +66,7 @@ export default function Home({ darkMode }) {
                   "React Developer",
                   "Node.js Developer",
                   "Frontend Developer",
-                  "Full Stack Developer",
+                  "Next js Developer",
                 ]}
                 loop={0}
                 cursor
